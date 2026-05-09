@@ -1,0 +1,49 @@
+{
+  "name": "bidcraft-compliance-matrix-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.crawde/bidcraft-compliance-matrix",
+  "description": "MCP server for RFP compliance matrix generation — requirement extraction, proposal section mapping, gap analysis, and response outlining for government and enterprise bids",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "bidcraft-compliance-matrix-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bidcraft",
+    "rfp",
+    "compliance-matrix",
+    "proposal",
+    "government-contracting",
+    "procurement",
+    "requirements-traceability",
+    "gap-analysis",
+    "bid-management",
+    "ai"
+  ],
+  "author": "Crawde",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crawde/mcp-bidcraft-compliance-matrix"
+  },
+  "homepage": "https://bidcraft.site",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

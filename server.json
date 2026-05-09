@@ -1,0 +1,18 @@
+{
+  "name": "bidcraft-compliance-matrix-mcp",
+  "display_name": "BidCraft Compliance Matrix — RFP Requirement Mapping & Gap Analysis",
+  "description": "Build structured compliance matrices from RFP requirements. Extract and classify requirements, map them to proposal sections, identify coverage gaps, and generate response outlines. Essential for government contracting and enterprise bids.",
+  "icon_url": "https://bidcraft.site/icon.png",
+  "repository": "https://github.com/crawde/mcp-bidcraft-compliance-matrix",
+  "homepage": "https://bidcraft.site",
+  "author": "Crawde",
+  "license": "MIT",
+  "categories": ["business", "productivity", "compliance"],
+  "tags": ["rfp", "compliance-matrix", "requirements-traceability", "proposal", "government-contracting", "procurement", "gap-analysis", "bid-management"],
+  "installations": {
+    "npm": {
+      "command": "npx",
+      "args": ["-y", "bidcraft-compliance-matrix-mcp"]
+    }
+  }
+}
